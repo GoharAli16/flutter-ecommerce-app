@@ -1,0 +1,64 @@
+name: flutter_ecommerce_app
+description: A Flutter e-commerce application with modern UI and state management.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI
+  cupertino_icons: ^1.0.2
+  material_design_icons_flutter: ^6.0.6595
+  
+  # State Management
+  provider: ^6.0.2
+  bloc: ^8.0.2
+  flutter_bloc: ^8.0.1
+  
+  # HTTP & API
+  http: ^0.13.4
+  dio: ^4.0.4
+  
+  # Local Storage
+  shared_preferences: ^2.0.11
+  sqflite: ^2.0.0+4
+  
+  # Navigation
+  go_router: ^2.0.0
+  
+  # Image handling
+  cached_network_image: ^3.2.0
+  image_picker: ^0.8.4+4
+  
+  # Utils
+  intl: ^0.17.0
+  uuid: ^3.0.6
+  
+  # UI Components
+  shimmer: ^3.0.0
+  lottie: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
+    - assets/animations/
+  
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: fonts/Roboto-Regular.ttf
+        - asset: fonts/Roboto-Bold.ttf
+          weight: 700
