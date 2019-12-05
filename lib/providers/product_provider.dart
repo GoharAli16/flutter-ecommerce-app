@@ -4,7 +4,7 @@ import '../services/product_service.dart';
 
 class ProductProvider with ChangeNotifier {
   final ProductService _productService = ProductService();
-  
+
   List<Product> _products = [];
   List<Product> _filteredProducts = [];
   List<String> _categories = [];
@@ -49,9 +49,13 @@ class ProductProvider with ChangeNotifier {
 
   void _filterProducts() {
     _filteredProducts = _products.where((product) {
-      final matchesSearch = product.name.toLowerCase().contains(_searchQuery.toLowerCase()) ||
-          product.description.toLowerCase().contains(_searchQuery.toLowerCase());
-      final matchesCategory = _selectedCategory == 'All' || product.category == _selectedCategory;
+      final matchesSearch =
+          product.name.toLowerCase().contains(_searchQuery.toLowerCase()) ||
+              product.description
+                  .toLowerCase()
+                  .contains(_searchQuery.toLowerCase());
+      final matchesCategory =
+          _selectedCategory == 'All' || product.category == _selectedCategory;
       return matchesSearch && matchesCategory;
     }).toList();
     notifyListeners();

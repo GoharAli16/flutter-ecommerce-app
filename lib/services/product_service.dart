@@ -4,7 +4,7 @@ import '../models/product.dart';
 
 class ProductService {
   static const String _baseUrl = 'https://fakestoreapi.com';
-  
+
   Future<List<Product>> getProducts() async {
     try {
       final response = await http.get(

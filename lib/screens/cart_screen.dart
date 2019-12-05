@@ -86,7 +86,8 @@ class CartScreen extends StatelessWidget {
                         cart.removeItem(item.productId);
                         ScaffoldMessenger.of(context).showSnackBar(
                           SnackBar(
-                            content: Text('${item.productName} removed from cart'),
+                            content:
+                                Text('${item.productName} removed from cart'),
                             backgroundColor: Colors.orange,
                           ),
                         );
@@ -137,7 +138,8 @@ class CartScreen extends StatelessWidget {
                           // Handle checkout
                           ScaffoldMessenger.of(context).showSnackBar(
                             const SnackBar(
-                              content: Text('Checkout functionality coming soon!'),
+                              content:
+                                  Text('Checkout functionality coming soon!'),
                               backgroundColor: Colors.blue,
                             ),
                           );

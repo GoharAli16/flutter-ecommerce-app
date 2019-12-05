@@ -15,7 +15,7 @@ class AuthProvider with ChangeNotifier {
     try {
       // Simulate API call
       await Future.delayed(const Duration(seconds: 2));
-      
+
       // Mock authentication - in real app, this would be an API call
       if (email.isNotEmpty && password.isNotEmpty) {
         _isAuthenticated = true;
@@ -38,7 +38,7 @@ class AuthProvider with ChangeNotifier {
     try {
       // Simulate API call
       await Future.delayed(const Duration(seconds: 2));
-      
+
       // Mock registration - in real app, this would be an API call
       if (name.isNotEmpty && email.isNotEmpty && password.isNotEmpty) {
         _isAuthenticated = true;

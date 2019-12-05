@@ -52,7 +52,8 @@ class ProductGrid extends StatelessWidget {
         return ProductCard(
           product: product,
           onAddToCart: () {
-            final cartProvider = Provider.of<CartProvider>(context, listen: false);
+            final cartProvider =
+                Provider.of<CartProvider>(context, listen: false);
             cartProvider.addItem(
               CartItem(
                 id: DateTime.now().millisecondsSinceEpoch.toString(),
